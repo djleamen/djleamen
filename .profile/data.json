@@ -1,25 +1,29 @@
 {
- "key": "e71da6d5",
+ "key": "f001bdfa",
  "stars": 73,
- "contributions": 2513,
+ "contributions": 2514,
  "repos": 67,
  "followers": 39,
  "languages": [
   [
+   "Jupyter Notebook",
+   52676985
+  ],
+  [
    "Python",
-   1597157
+   1695433
   ],
   [
    "JavaScript",
-   1225126
+   1325225
   ],
   [
    "Java",
    830998
   ],
   [
-   "Jupyter Notebook",
-   459056
+   "C++",
+   692113
   ],
   [
    "TypeScript",
@@ -28,10 +32,6 @@
   [
    "Vue",
    298694
-  ],
-  [
-   "C#",
-   241356
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 67,
+    "c": 68,
     "day": 12,
     "today": true
    }
@@ -1275,7 +1275,7 @@
    "text": "This repository showcases various old code snippets from past projects, highlighting my knowledge and skills in Java, C++, and Python.",
    "fork": false,
    "stars": 1,
-   "language": "Java",
+   "language": "Jupyter Notebook",
    "topics": []
   },
   {
