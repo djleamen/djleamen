@@ -1,7 +1,7 @@
 {
- "key": "45044faf",
+ "key": "5b23210e",
  "stars": 73,
- "contributions": 2585,
+ "contributions": 2532,
  "repos": 67,
  "followers": 38,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 71,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
