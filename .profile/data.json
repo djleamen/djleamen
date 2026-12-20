@@ -1,7 +1,7 @@
 {
- "key": "4d1f1f53",
- "stars": 73,
- "contributions": 2682,
+ "key": "212ca1",
+ "stars": 75,
+ "contributions": 2686,
  "repos": 69,
  "followers": 37,
  "languages": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 17,
+    "c": 21,
     "day": 20,
     "today": true
    },
@@ -439,6 +439,24 @@
     "maven",
     "opengl"
    ]
+  },
+  {
+   "name": "skills-agent-orchestration-build-your-ai-dream-team",
+   "url": "https://github.com/djleamen/skills-agent-orchestration-build-your-ai-dream-team",
+   "text": "Exercise: Agent Orchestration: Build Your AI Dream Team",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "skills-agentic-workflows-that-read-the-room",
+   "url": "https://github.com/djleamen/skills-agentic-workflows-that-read-the-room",
+   "text": "Exercise: Agentic Workflows That Read the Room",
+   "fork": false,
+   "stars": 1,
+   "language": "Astro",
+   "topics": []
   },
   {
    "name": "create-your-first-agent",
@@ -1284,24 +1302,6 @@
     "config",
     "github-config"
    ]
-  },
-  {
-   "name": "skills-agent-orchestration-build-your-ai-dream-team",
-   "url": "https://github.com/djleamen/skills-agent-orchestration-build-your-ai-dream-team",
-   "text": "Exercise: Agent Orchestration: Build Your AI Dream Team",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "skills-agentic-workflows-that-read-the-room",
-   "url": "https://github.com/djleamen/skills-agentic-workflows-that-read-the-room",
-   "text": "Exercise: Agentic Workflows That Read the Room",
-   "fork": false,
-   "stars": 0,
-   "language": "Astro",
-   "topics": []
   }
  ]
 }
