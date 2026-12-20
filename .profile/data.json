@@ -1,8 +1,8 @@
 {
- "key": "131f98f0",
+ "key": "4d1f1f53",
  "stars": 73,
- "contributions": 2665,
- "repos": 67,
+ "contributions": 2682,
+ "repos": 69,
  "followers": 37,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "JavaScript",
-   1379652
+   1379812
   ],
   [
    "Java",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 17,
     "day": 20,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 9,
+  "current": 10,
   "longest": 17
  },
  "pins": [
@@ -1284,6 +1284,24 @@
     "config",
     "github-config"
    ]
+  },
+  {
+   "name": "skills-agent-orchestration-build-your-ai-dream-team",
+   "url": "https://github.com/djleamen/skills-agent-orchestration-build-your-ai-dream-team",
+   "text": "Exercise: Agent Orchestration: Build Your AI Dream Team",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "skills-agentic-workflows-that-read-the-room",
+   "url": "https://github.com/djleamen/skills-agentic-workflows-that-read-the-room",
+   "text": "Exercise: Agentic Workflows That Read the Room",
+   "fork": false,
+   "stars": 0,
+   "language": "Astro",
+   "topics": []
   }
  ]
 }
