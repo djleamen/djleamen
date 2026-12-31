@@ -1,5 +1,5 @@
 {
- "key": "f0b96e53",
+ "key": "77e63058",
  "stars": 75,
  "contributions": 2868,
  "repos": 69,
@@ -199,6 +199,42 @@
    ]
   },
   {
+   "name": "Scrozam",
+   "url": "https://github.com/djleamen/Scrozam",
+   "text": "Scrozam! is a web application that detects songs using the ACRCloud API and scrobbles the identified tracks to a user's Last.fm account.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": [
+    "api",
+    "lastfm",
+    "lastfm-api",
+    "music",
+    "scrobble",
+    "scrobbler"
+   ]
+  },
+  {
+   "name": "troubleshoot-agent",
+   "url": "https://github.com/djleamen/troubleshoot-agent",
+   "text": "Building Intelligent Troubleshooting Agents by Microsoft on Coursera",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "ai",
+    "bert",
+    "classification",
+    "coursera",
+    "coursework",
+    "decision-trees",
+    "feature-selection",
+    "fine-tuning",
+    "lora",
+    "ml"
+   ]
+  },
+  {
    "name": "doc-reader",
    "url": "https://github.com/djleamen/doc-reader",
    "text": "Large document Q&A agent using RAG",
@@ -216,42 +252,6 @@
     "langchain",
     "nlp",
     "nltk"
-   ]
-  },
-  {
-   "name": "Scrozam",
-   "url": "https://github.com/djleamen/Scrozam",
-   "text": "Scrozam! is a web application that detects songs using the ACRCloud API and scrobbles the identified tracks to a user's Last.fm account.",
-   "fork": false,
-   "stars": 3,
-   "language": "JavaScript",
-   "topics": [
-    "api",
-    "lastfm",
-    "lastfm-api",
-    "music",
-    "scrobble",
-    "scrobbler"
-   ]
-  },
-  {
-   "name": "modelcules",
-   "url": "https://github.com/djleamen/modelcules",
-   "text": "Render 3D models of molecules by entering their chemical formulae",
-   "fork": false,
-   "stars": 4,
-   "language": "TypeScript",
-   "topics": [
-    "3d",
-    "api",
-    "chemical",
-    "chemistry",
-    "chemspider",
-    "iupac",
-    "molecular-modeling",
-    "molecule",
-    "physics",
-    "pubchem"
    ]
   }
  ],
