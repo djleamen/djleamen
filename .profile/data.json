@@ -1,7 +1,7 @@
 {
- "key": "df9b5f6a",
+ "key": "3efcd2b8",
  "stars": 75,
- "contributions": 2785,
+ "contributions": 2818,
  "repos": 69,
  "followers": 36,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "Python",
-   1802340
+   1879498
   ],
   [
    "JavaScript",
-   1379812
+   1382150
   ],
   [
    "Java",
-   813841
+   824294
   ],
   [
    "C++",
@@ -27,7 +27,7 @@
   ],
   [
    "TypeScript",
-   334729
+   334094
   ],
   [
    "Vue",
@@ -126,11 +126,15 @@
     "today": false
    },
    {
-    "c": 34,
+    "c": 67,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
