@@ -1,9 +1,9 @@
 {
- "key": "4846f575",
- "stars": 75,
+ "key": "1c7caf96",
+ "stars": 76,
  "contributions": 2871,
  "repos": 69,
- "followers": 36,
+ "followers": 37,
  "languages": [
   [
    "Jupyter Notebook",
@@ -410,6 +410,24 @@
    ]
   },
   {
+   "name": "better-visualizer",
+   "url": "https://github.com/djleamen/better-visualizer",
+   "text": "Music visualizer with real-time mood detection and physics-based fluid visuals. Inspired by the Apple Music/iTunes visualizer.",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "mood-detection",
+    "music",
+    "music-visualization",
+    "music-visualizer",
+    "physics",
+    "visual",
+    "visualization",
+    "threejs"
+   ]
+  },
+  {
    "name": "mai-buddy",
    "url": "https://github.com/djleamen/mai-buddy",
    "text": "Mai Buddy is a highly customizable, personal AI agent",
@@ -621,24 +639,6 @@
     "statistics",
     "stroke-prediction",
     "xgboost"
-   ]
-  },
-  {
-   "name": "better-visualizer",
-   "url": "https://github.com/djleamen/better-visualizer",
-   "text": "Music visualizer with real-time mood detection and physics-based fluid visuals. Inspired by the Apple Music/iTunes visualizer.",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": [
-    "mood-detection",
-    "music",
-    "music-visualization",
-    "music-visualizer",
-    "physics",
-    "visual",
-    "visualization",
-    "threejs"
    ]
   },
   {
